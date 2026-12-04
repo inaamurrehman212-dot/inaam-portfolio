@@ -14,6 +14,24 @@
 @media(max-width:560px){.wrap{width:calc(100% - 34px)}.hero{padding:55px 0}.hero h1{font-size:46px;letter-spacing:-2.8px}.hero p{font-size:16px}.float-card{left:-12px;bottom:18px}.section{padding:68px 0}.services,.projects,.process,.skill-layout{grid-template-columns:1fr}.panel,.formbox,.contact-info{padding:23px}.formrow{grid-template-columns:1fr}.portrait .initials{font-size:88px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
  .portrait:before{display:none}.portrait img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;z-index:2;opacity:1;visibility:visible}
+
+/* Portrait spacing and floating card visibility refinement */
+.portrait img{
+  inset:16px 0 0 !important;
+  width:100% !important;
+  height:calc(100% - 16px) !important;
+  object-fit:cover !important;
+  object-position:center 26% !important;
+}
+.float-card{
+  z-index:5;
+  left:-28px;
+  bottom:28px;
+}
+@media(max-width:850px){
+  .float-card{left:-10px;bottom:20px}
+}
+
 </style>
 </head>
 <body>
