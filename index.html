@@ -39,6 +39,26 @@
   border-color:#e2e5e0 !important;
 }
 
+
+/* Final portrait composition: restore green frame and show full hair */
+.portrait{
+  background:linear-gradient(145deg,#e2ebd8,#cbd9c4) !important;
+  border:1px solid #d5dfd0 !important;
+  overflow:hidden !important;
+  position:relative !important;
+}
+.portrait img{
+  position:absolute !important;
+  inset:0 !important;
+  width:100% !important;
+  height:100% !important;
+  object-fit:contain !important;
+  object-position:center bottom !important;
+  z-index:3 !important;
+}
+.portrait-shell{position:relative;z-index:1}
+.float-card{z-index:5}
+
 </style>
 </head>
 <body>
