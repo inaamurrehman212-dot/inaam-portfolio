@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inaam-portfolio-9rt.pages.dev/sitemap.xml
